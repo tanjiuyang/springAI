@@ -1,3 +1,18 @@
+server:
+  port: 9999
+
 spring:
   application:
     name: springAI
+    version: 0.0.1
+
+  ai:
+    deepseek:
+      api-key: sk-fcce0067c47b4268868b3acd6e1836da
+
+  datasource:
+    url: jdbc:mysql://43.136.136.199:3306/springai?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: Jiuyang930511.
+    # 驱动类（Spring Boot 2.x+ 可以省略，会自动识别）
+    driver-class-name: com.mysql.cj.jdbc.Driver
